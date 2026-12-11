@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover TV shows, watch trailers, and keep a personal watchlist with LukFlix.">
+    <title>LukFlix — Discover shows</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="index.html">LukFlix</a>
+        <p id="user" aria-live="polite" hidden></p>
+        <a class="sign" href="index2.html">Sign up</a>
+        <a href="index3.html">Log in</a>
+        <a href="index4.html">My watchlist</a>
+        <a href="index5.html">Profile</a>
+        <form class="search" id="search-form" role="search">
+            <input id="search-input" type="search" placeholder="Search shows..." aria-label="Search shows">
+            <button type="submit">Search</button>
+        </form>
+    </header>
+    <main>
+        <section class="title"><h1>Popular Shows</h1></section>
+        <section class="main-movie" aria-label="Welcome to LukFlix">
+            <div class="big-image" aria-hidden="true"></div>
+            <div class="movie-text">
+                <h2>Find your next favorite</h2>
+                <p>Discover shows, watch trailers, and build your watchlist.</p>
+            </div>
+        </section>
+        <h2 id="browse-heading" class="top">Popular picks</h2>
+        <section id="root" class="movies" aria-live="polite" aria-busy="true"></section>
+    </main>
+    <footer><p>Thanks for watching with LukFlix. More shows are on the way.</p></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

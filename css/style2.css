@@ -1,0 +1,13 @@
+:root{color-scheme:dark;--accent:#e50914;--bg:#090b10;--surface:#141821;--line:#2b303d;--text:#f4f5f7;--muted:#a4adbd}
+*{box-sizing:border-box}
+body{display:grid;min-height:100vh;margin:0;padding:24px;place-items:center;background:radial-gradient(ellipse at top,#271319,var(--bg) 65%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.container{width:min(100%,420px)}
+.form{padding:clamp(26px,7vw,42px);border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 24px 70px #0006}
+.form h2{margin:0 0 26px;text-align:center;font-size:30px;letter-spacing:-.8px}
+.form input{display:block;width:100%;margin:0 0 15px;padding:14px;border:1px solid var(--line);border-radius:9px;background:#0b0e14;color:var(--text);font:inherit;outline:none}
+.form input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #e5091425}
+.form button{width:100%;padding:14px;border:0;border-radius:9px;background:var(--accent);color:white;font:inherit;font-weight:750;cursor:pointer;transition:background .2s,transform .2s}
+.form button:hover{transform:translateY(-1px);background:#ff3039}
+.form p{margin:22px 0 0;color:var(--muted);text-align:center;font-size:14px}
+.form a{color:#ff646c;font-weight:650}
+.form a:hover{text-decoration:underline}

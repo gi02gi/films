@@ -1,0 +1,5 @@
+@import url("style.css");
+body{padding:0}
+.header{margin:0}
+body>h1{width:min(1180px,90%);margin:38px auto 24px;font-size:clamp(30px,5vw,44px);letter-spacing:-1px}
+#watchlist-root>p{grid-column:1/-1;margin:60px 0;color:#a4adbd;text-align:center;font-size:18px}
